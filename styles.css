@@ -1,0 +1,27 @@
+.header-gradient {
+    background: linear-gradient(135deg, #11998e, #2da059);
+}
+.card-header-gradient {
+    background: linear-gradient(135deg, #88c3b6, #a3d9c5); /* vert doux, pastel */
+    padding: 0.75rem 1rem;
+    font-weight: 500;
+}
+.header-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 3px;
+}
+.table-scrollable {
+  max-height: 400px;   /* hauteur maximale souhaitée */
+  overflow-y: auto;    /* scroll vertical si contenu dépasse */
+  overflow-x: auto;    /* scroll horizontal si tableau large */
+}
+#myChart {
+    max-height: 500px;
+}
+.footer-gradient {
+    background: linear-gradient(180deg, #11998e, #2da059);
+}

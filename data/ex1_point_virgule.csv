@@ -1,0 +1,15 @@
+mois;produit;region;ventes;chiffre_affaires
+2024-01;Ordinateur;Île-de-France;120;96000
+2024-01;Ordinateur;Occitanie;75;60000
+2024-01;Smartphone;Île-de-France;200;140000
+2024-01;Smartphone;Occitanie;130;91000
+
+2024-02;Ordinateur;Île-de-France;110;88000
+2024-02;Ordinateur;Occitanie;80;64000
+2024-02;Smartphone;Île-de-France;210;147000
+2024-02;Smartphone;Occitanie;150;105000
+
+2024-03;Ordinateur;Île-de-France;140;112000
+2024-03;Ordinateur;Occitanie;90;72000
+2024-03;Smartphone;Île-de-France;230;161000
+2024-03;Smartphone;Occitanie;170;119000
